@@ -1,15 +1,3 @@
-"""Build the labelled datasets from the raw transactions and the academic calendar.
-
-Input : data/transactions_raw.csv, data/calendar.csv
-Output: data/transactions_labeled.csv  (one row per transaction)
-        data/daily.csv                 (one row per calendar day, zero-spend days included)
-
-Rules (all editable in data/calendar.csv):
-  * term_phase  = exams | holidays | classes, by date.
-  * days_since_exam = days since the END of the most recent exam period
-                      (empty during an exam period and before the first one).
-  * post_exam_window = 1 if 1 <= days_since_exam <= WINDOW_DAYS.
-"""
 from pathlib import Path
 import pandas as pd
 
