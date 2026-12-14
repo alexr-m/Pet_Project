@@ -1,13 +1,3 @@
-"""Descriptive analysis + one-way ANOVA with Bonferroni-corrected pairwise t-tests.
-
-Unit of analysis = one calendar day (days without spending count as 0 EUR).
-Day groups, in order of priority: exam period > post-exam window (7 d) >
-holidays > regular class days.
-
-Outputs: results/table1_group_summary.csv, results/anova_pairwise_bonferroni.csv,
-         results/table2_per_window.csv, results/sensitivity.csv,
-         figures/fig1_timeline.png, figures/fig2_group_means.png
-"""
 from itertools import combinations
 from pathlib import Path
 import pandas as pd
