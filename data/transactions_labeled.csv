@@ -1,0 +1,107 @@
+date,amount,description,with_whom,category,source,term_phase,days_since_exam,exam_type,exam_label,post_exam_window,window_id
+2026-01-28,5.5,Afternoon snack,Solo,Food & drink,bank,classes,,,,0,
+2026-01-30,5.5,Afternoon snack,Friends,Food & drink,cash,classes,,,,0,
+2026-02-03,6.49,Spotify Student,Solo,Subscriptions,bank,exams,,midterm,M2,0,
+2026-02-03,3.0,Sandwich,Solo,Food & drink,cash,exams,,midterm,M2,0,
+2026-02-05,2.5,Sandwich,Solo,Food & drink,cash,exams,,midterm,M2,0,
+2026-02-08,12.0,Dinner at a restaurant,Friends,Food & drink,bank,classes,1.0,midterm,M2,1,M2
+2026-02-08,8.5,Partying,Friends,Leisure,bank,classes,1.0,midterm,M2,1,M2
+2026-02-11,6.5,Afternoon snack,Friends,Food & drink,cash,classes,4.0,midterm,M2,1,M2
+2026-02-14,10.0,Valentine's gift,Partner,Gifts,bank,classes,7.0,midterm,M2,1,M2
+2026-02-14,8.5,Drinks at a bar,Partner,Leisure,cash,classes,7.0,midterm,M2,1,M2
+2026-02-16,6.5,Afternoon snack,Solo,Food & drink,cash,classes,9.0,midterm,M2,0,
+2026-02-17,3.0,Sandwich,Solo,Food & drink,bank,classes,10.0,midterm,M2,0,
+2026-02-18,2.5,Sandwich,Friends,Food & drink,cash,classes,11.0,midterm,M2,0,
+2026-02-19,2.5,Sandwich,Solo,Food & drink,bank,classes,12.0,midterm,M2,0,
+2026-02-20,10.0,Sports activity,Friends,Sports,bank,classes,13.0,midterm,M2,0,
+2026-02-20,3.0,Sandwich,Friends,Food & drink,cash,classes,13.0,midterm,M2,0,
+2026-02-21,33.0,Dinner at a restaurant,Partner,Food & drink,bank,classes,14.0,midterm,M2,0,
+2026-02-25,6.5,Afternoon snack,Friends,Food & drink,bank,classes,18.0,midterm,M2,0,
+2026-02-26,6.5,Afternoon snack,Solo,Food & drink,cash,classes,19.0,midterm,M2,0,
+2026-03-02,6.0,Afternoon snack,Solo,Food & drink,bank,classes,23.0,midterm,M2,0,
+2026-03-03,12.0,Public transport top-up,Solo,Transport,bank,classes,24.0,midterm,M2,0,
+2026-03-03,6.49,Spotify Student,Solo,Subscriptions,bank,classes,24.0,midterm,M2,0,
+2026-03-05,2.5,Sandwich,Solo,Food & drink,bank,classes,26.0,midterm,M2,0,
+2026-03-06,3.0,Sandwich,Solo,Food & drink,bank,classes,27.0,midterm,M2,0,
+2026-03-07,6.5,Afternoon snack,Partner,Food & drink,bank,classes,28.0,midterm,M2,0,
+2026-03-12,6.0,Afternoon snack,Solo,Food & drink,cash,exams,,final,F2,0,
+2026-03-17,2.5,Sandwich,Friends,Food & drink,bank,exams,,final,F2,0,
+2026-03-20,10.0,Cinema,Partner,Leisure,bank,classes,1.0,final,F2,1,F2
+2026-03-20,12.5,Dinner at a restaurant,Partner,Food & drink,bank,classes,1.0,final,F2,1,F2
+2026-03-20,8.5,Night out after exams,Friends,Leisure,bank,classes,1.0,final,F2,1,F2
+2026-03-20,5.0,Sports activity,Friends,Sports,bank,classes,1.0,final,F2,1,F2
+2026-03-21,5.5,Drinks at a bar,Friends,Leisure,cash,classes,2.0,final,F2,1,F2
+2026-03-25,3.5,Sandwich,Solo,Food & drink,cash,classes,6.0,final,F2,1,F2
+2026-03-28,3.5,Sandwich,Partner,Food & drink,cash,holidays,9.0,final,F2,0,
+2026-03-30,7.5,Drinks at a bar,Friends,Leisure,cash,holidays,11.0,final,F2,0,
+2026-03-31,29.5,Dinner at a restaurant,Partner,Food & drink,bank,holidays,12.0,final,F2,0,
+2026-04-01,7.0,Supermarket,Solo,Groceries,bank,holidays,13.0,final,F2,0,
+2026-04-02,3.0,Sandwich,Solo,Food & drink,cash,holidays,14.0,final,F2,0,
+2026-04-03,6.49,Spotify Student,Solo,Subscriptions,bank,holidays,15.0,final,F2,0,
+2026-04-05,3.0,Sandwich,Partner,Food & drink,cash,holidays,17.0,final,F2,0,
+2026-04-09,2.5,Sandwich,Friends,Food & drink,cash,classes,21.0,final,F2,0,
+2026-04-10,3.5,Sandwich,Solo,Food & drink,cash,classes,22.0,final,F2,0,
+2026-04-11,29.5,Dinner at a restaurant,Partner,Food & drink,bank,classes,23.0,final,F2,0,
+2026-04-15,4.0,Printing,Solo,University,bank,classes,27.0,final,F2,0,
+2026-04-20,5.0,Sports activity,Friends,Sports,bank,classes,32.0,final,F2,0,
+2026-04-20,3.0,Sandwich,Solo,Food & drink,cash,classes,32.0,final,F2,0,
+2026-04-23,8.0,Small gift,Family,Gifts,bank,classes,35.0,final,F2,0,
+2026-04-23,12.0,Roses,Partner,Gifts,bank,classes,35.0,final,F2,0,
+2026-04-23,5.0,Afternoon snack,Friends,Food & drink,bank,classes,35.0,final,F2,0,
+2026-04-24,3.5,Sandwich,Solo,Food & drink,cash,classes,36.0,final,F2,0,
+2026-04-25,9.5,Dinner at a restaurant,Friends,Food & drink,bank,classes,37.0,final,F2,0,
+2026-04-27,26.0,Dinner at a restaurant,Partner,Food & drink,bank,classes,39.0,final,F2,0,
+2026-05-02,11.5,Supermarket,Solo,Groceries,bank,classes,44.0,final,F2,0,
+2026-05-02,3.5,Sandwich,Family,Food & drink,cash,classes,44.0,final,F2,0,
+2026-05-03,20.0,Mother's Day gift,Family,Gifts,bank,classes,45.0,final,F2,0,
+2026-05-03,6.49,Spotify Student,Solo,Subscriptions,bank,classes,45.0,final,F2,0,
+2026-05-04,14.5,Supermarket,Family,Groceries,bank,exams,,midterm,M3,0,
+2026-05-05,10.0,Public transport top-up,Solo,Transport,bank,exams,,midterm,M3,0,
+2026-05-05,6.5,Afternoon snack,Friends,Food & drink,cash,exams,,midterm,M3,0,
+2026-05-09,13.0,Dinner at a restaurant,Friends,Food & drink,bank,classes,1.0,midterm,M3,1,M3
+2026-05-09,8.0,Partying,Friends,Leisure,bank,classes,1.0,midterm,M3,1,M3
+2026-05-13,12.0,Public transport top-up,Solo,Transport,bank,classes,5.0,midterm,M3,1,M3
+2026-05-13,7.5,Takeaway,Solo,Food & drink,bank,classes,5.0,midterm,M3,1,M3
+2026-05-13,6.5,Drinks at a bar,Friends,Leisure,bank,classes,5.0,midterm,M3,1,M3
+2026-05-14,3.0,Sandwich,Solo,Food & drink,bank,classes,6.0,midterm,M3,1,M3
+2026-05-15,12.5,Sports activity,Friends,Leisure,bank,classes,7.0,midterm,M3,1,M3
+2026-05-15,5.0,Afternoon snack,Friends,Food & drink,bank,classes,7.0,midterm,M3,1,M3
+2026-05-16,5.5,Afternoon snack,Partner,Food & drink,bank,classes,8.0,midterm,M3,0,
+2026-05-16,5.0,Takeaway,Solo,Food & drink,bank,classes,8.0,midterm,M3,0,
+2026-05-18,2.5,Sandwich,Solo,Food & drink,bank,classes,10.0,midterm,M3,0,
+2026-05-19,6.5,Afternoon snack,Solo,Food & drink,bank,classes,11.0,midterm,M3,0,
+2026-05-20,5.0,Sports activity,Solo,Sports,bank,classes,12.0,midterm,M3,0,
+2026-05-20,3.0,Sandwich,Solo,Food & drink,bank,classes,12.0,midterm,M3,0,
+2026-05-25,3.0,Sandwich,Solo,Food & drink,bank,classes,17.0,midterm,M3,0,
+2026-05-28,10.0,Public transport top-up,Solo,Transport,bank,classes,20.0,midterm,M3,0,
+2026-05-29,3.0,Sandwich,Friends,Food & drink,bank,classes,21.0,midterm,M3,0,
+2026-06-03,6.49,Spotify Student,Solo,Subscriptions,bank,classes,26.0,midterm,M3,0,
+2026-06-09,2.5,Sandwich,Solo,Food & drink,cash,exams,,final,F3,0,
+2026-06-12,3.0,Sandwich,Solo,Food & drink,bank,exams,,final,F3,0,
+2026-06-18,3.0,Sandwich,Friends,Food & drink,cash,exams,,final,F3,0,
+2026-06-20,13.0,Dinner at a restaurant,Friends,Food & drink,bank,holidays,2.0,final,F3,1,F3
+2026-06-20,10.0,Sports activity,Solo,Sports,bank,holidays,2.0,final,F3,1,F3
+2026-06-23,10.0,Fireworks,Friends,Leisure,cash,holidays,5.0,final,F3,1,F3
+2026-06-23,2.5,Takeaway,Friends,Food & drink,cash,holidays,5.0,final,F3,1,F3
+2026-06-25,6.0,Supermarket,Family,Groceries,bank,holidays,7.0,final,F3,1,F3
+2026-06-26,41.0,Concert tickets,Friends,Leisure,bank,holidays,8.0,final,F3,0,
+2026-06-27,9.0,Drinks at a bar,Friends,Leisure,bank,holidays,9.0,final,F3,0,
+2026-06-28,25.0,Shopping,Partner,Leisure,cash,holidays,10.0,final,F3,0,
+2026-06-30,2.5,Beach day (drinks),Friends,Food & drink,bank,holidays,12.0,final,F3,0,
+2026-07-02,7.0,Takeaway,Friends,Food & drink,bank,holidays,14.0,final,F3,0,
+2026-07-03,2.5,Drinks at a bar,Partner,Leisure,bank,holidays,15.0,final,F3,0,
+2026-07-03,6.49,Spotify Student,Solo,Subscriptions,bank,holidays,15.0,final,F3,0,
+2026-07-04,3.5,Beach day (drinks),Friends,Food & drink,bank,holidays,16.0,final,F3,0,
+2026-07-05,2.5,Drinks at a bar,Family,Leisure,cash,holidays,17.0,final,F3,0,
+2026-07-06,10.0,Public transport top-up,Solo,Transport,bank,holidays,18.0,final,F3,0,
+2026-07-09,14.0,Dinner at a restaurant,Partner,Transport,bank,holidays,21.0,final,F3,0,
+2026-07-09,19.5,Partying,Partner,Leisure,bank,holidays,21.0,final,F3,0,
+2026-07-10,10.5,Partying,Friends,Leisure,bank,holidays,22.0,final,F3,0,
+2026-07-12,5.0,Sports activity,Solo,Sports,bank,holidays,24.0,final,F3,0,
+2026-07-13,16.0,Beach day (lunch + drinks),Partner,Leisure,bank,holidays,25.0,final,F3,0,
+2026-07-14,8.5,Train,Partner,Travel,bank,holidays,26.0,final,F3,0,
+2026-07-16,25.0,Dinner at a restaurant,Partner,Food & drink,bank,holidays,28.0,final,F3,0,
+2026-07-17,10.5,Fast food,Partner,Food & drink,bank,holidays,29.0,final,F3,0,
+2026-07-19,5.0,Drinks at a bar,Friends,Leisure,cash,holidays,31.0,final,F3,0,
+2026-07-20,12.0,Public transport top-up,Solo,Transport,bank,holidays,32.0,final,F3,0,
+2026-07-24,9.5,Fast food,Friends,Food & drink,cash,holidays,36.0,final,F3,0,

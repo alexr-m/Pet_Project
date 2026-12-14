@@ -1,0 +1,24 @@
+antecedent,consequent,support,confidence,lift
+period=post-exam (7 d),cat=Leisure + with=Friends,0.085,0.538,3.679
+cat=Leisure + with=Friends,period=post-exam (7 d),0.085,0.583,3.679
+period=post-exam (7 d) + with=Friends,cat=Leisure,0.085,0.778,3.543
+period=post-exam (7 d),cat=Leisure,0.098,0.615,2.803
+cat=Leisure,period=post-exam (7 d),0.098,0.444,2.803
+cat=Leisure + period=post-exam (7 d),with=Friends,0.085,0.875,2.392
+cat=Food & drink + period=post-exam (7 d),with=Friends,0.098,0.8,2.187
+period=post-exam (7 d),cat=Food & drink + with=Friends,0.098,0.615,2.103
+period=post-exam (7 d),with=Friends,0.11,0.692,1.892
+cat=Leisure,with=Friends,0.146,0.667,1.822
+cat=Leisure,period=holidays,0.122,0.556,1.752
+with=Partner,period=holidays,0.122,0.556,1.752
+cat=Food & drink + with=Solo,period=classes,0.207,0.607,1.464
+period=classes,cat=Food & drink + with=Solo,0.207,0.5,1.464
+period=classes + with=Friends,cat=Food & drink,0.11,1.0,1.439
+with=Solo,period=classes,0.268,0.564,1.36
+period=classes,with=Solo,0.268,0.647,1.36
+period=exams,cat=Food & drink,0.098,0.889,1.279
+period=post-exam (7 d) + with=Friends,cat=Food & drink,0.098,0.889,1.279
+with=Solo,cat=Food & drink + period=classes,0.207,0.436,1.233
+cat=Food & drink + period=classes,with=Solo,0.207,0.586,1.233
+cat=Food & drink,period=classes,0.354,0.509,1.227
+period=classes,cat=Food & drink,0.354,0.853,1.227

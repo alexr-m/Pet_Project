@@ -1,0 +1,5 @@
+group,days,mean_eur_day,sem,median_eur_day,pct_days_with_spend,total_eur
+classes,82,3.95,0.8,0.0,41.46,323.97
+post-exam (7 d),28,7.12,1.95,0.0,46.43,199.5
+exams,29,2.07,0.8,0.0,31.03,59.99
+holidays,39,7.82,1.62,5.0,66.67,304.98
