@@ -1,11 +1,3 @@
-"""Basket analysis with apriori (adapted from Practice Session PS04).
-
-Each day with at least one purchase is a "basket". Its items are the period the day
-belongs to, who I was with and the spending categories. Rules that involve the
-post-exam period show what I tend to do after exams.
-
-Output: results/basket_rules.csv
-"""
 from pathlib import Path
 import pandas as pd
 from apyori import apriori
@@ -19,7 +11,6 @@ MIN_LIFT = 1.2
 
 
 def interpret_apyori_output(results):
-    """Same helper as in PS04: one dict per rule."""
     rules = []
     for rec in results:
         if len(rec.items) > 1:
