@@ -37,7 +37,9 @@ After that, I constructed \emph{calendar.csv}, a file with the exam weeks (disti
 To start the analysis, I computed the mean and the standard error of the daily spending for each group. As I learned in another course (Statistical Models), I ran an ANOVA and pairwise t-tests, and obtained the p-values with Bonferroni correction (six comparisons). I also applied part of the PS07 code to compute the mean depth of each day in an Isolation Forest, using the daily spending and the number of transactions as features (with a small correction for identical days, such as the days with no spending). With this, I can check whether the most anomalous days (low mean depth, i.e., an outlier score above 0.5) fall in post-exam windows. Lastly, I obtained association rules with Apriori (PS04): each day with at least one purchase (82 days) is a basket with the elements \emph{Period}, \emph{With whom} and \emph{Category}, and I kept the rules with a minimum support of 0.08, confidence of 0.4 and lift of 1.2.
 
 \section{Results}
-First, I computed the mean daily spending and the percentage of days with at least one transaction for each group (Figure~\ref{fig:timeline} shows the daily series): classes, 3.95\,\eur{} (41\%); post-exam windows, 7.12\,\eur{} (46\%); exams, 2.07\,\eur{} (31\%); and holidays, 7.82\,\eur{} (67\%). The first thing I observe is that I spend less during exams.
+First, I computed the mean daily spending and the percentage of days with at least one transaction for each group (Figure~\ref{fig:timeline} shows the daily series and Table~\ref{tab:windows} gives the details): classes, 3.95\,\eur{} (41\%); post-exam windows, 7.12\,\eur{} (46\%); exams, 2.07\,\eur{} (31\%); and holidays, 7.82\,\eur{} (67\%). The first thing I observe is that I spend less during exams.
+
+Looking at what I spend on, the biggest difference is leisure: I did not register a single leisure expense on class days or in exam periods, while I spent 78\,\eur{} on it in the post-exam windows and 138\,\eur{} on holidays. On class days, most of my money (207\,\eur{} out of 324\,\eur{}) went to food and drink. The company also changes: 14 of my 24 transactions in post-exam windows (58\%) were with friends, against 10 of 43 (23\%) on class days. The average ticket grows too, from 5.45\,\eur{} during exams and 7.53\,\eur{} on class days to 8.31\,\eur{} after exams and 10.89\,\eur{} on holidays.
 
 \begin{figure*}[!t]
   \centering
@@ -46,30 +48,37 @@ First, I computed the mean daily spending and the percentage of days with at lea
   \label{fig:timeline}
 \end{figure*}
 
-But that is not enough: I need to test whether these differences in mean are statistically significant. The ANOVA gives $F(3,174)=3.89$ and $p=0.010$, so at the 5\% significance level the means are not the same in every group. Comparing every pair of groups with t-tests (Bonferroni-corrected p-values), the only pair whose means differ significantly is exams and holidays ($p=0.033$). For the others I cannot say so: post-exams and classes, $p=0.47$; exams and classes, $p=1.00$; holidays and classes, $p=0.11$; post-exams and exams, $p=0.11$; and post-exams and holidays, $p=1.00$. The post-exam mean also depends on one expensive day: without the 36\,\eur{} spent on 20 March it falls from 7.12\,\eur{} to 6.06\,\eur{}.
-
-Table~\ref{tab:windows} shows each post-exam window. All of them have a higher mean than the class days (3.95\,\eur{}). The windows after the second midterm (M2) and the second finals (F2) are almost identical, around 6.5\,\eur{}, whereas those of the third round differ: M3 is the highest (9.64\,\eur{}) and corresponds to the midterm that I found hardest, while F3 (5.93\,\eur{}) is the lowest and already falls within the summer holidays. With only one window per case, this is an observation, not an explanation.
-
-\begin{table}[t]
-  \caption{Post-exam windows (7 days each). Diff.\ is the mean minus the class-day mean (3.95\,\eur/day).}
+\begin{table*}[!t]
+  \caption{Daily spending by group (top) and by post-exam window (bottom). SE is the standard error of the mean; Diff.\ is the mean minus the class-day mean.}
   \label{tab:windows}
   \small
-  \setlength{\tabcolsep}{4pt}
-  \begin{tabular}{llrrr}
+  \setlength{\tabcolsep}{6pt}
+  \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrr}
     \toprule
-    Window & Type & Trans. & Mean (\eur/day) & Diff.\ \\
+    Group & Days & Trans. & Mean (\eur/day) & SE & Days $>0$ & Diff. \\
     \midrule
-    M2 & Midterm & 5 & 6.50 & $+2.55$ \\
-    F2 & Final & 6 & 6.43 & $+2.48$ \\
-    M3 & Midterm & 8 & 9.64 & $+5.69$ \\
-    F3 & Final & 5 & 5.93 & $+1.98$ \\
+    Class days & 82 & 43 & 3.95 & 0.80 & 41\% & -- \\
+    Post-exam windows & 28 & 24 & 7.12 & 1.95 & 46\% & +3.17 \\
+    Exam periods & 29 & 11 & 2.07 & 0.80 & 31\% & $-1.88$ \\
+    Holidays & 39 & 28 & 7.82 & 1.62 & 67\% & +3.87 \\
+    \midrule
+    M2 (midterm) & 7 & 5 & 6.50 & 3.48 & 43\% & +2.55 \\
+    F2 (final) & 7 & 6 & 6.43 & 5.00 & 43\% & +2.48 \\
+    M3 (midterm) & 7 & 8 & 9.64 & 4.31 & 57\% & +5.69 \\
+    F3 (final) & 7 & 5 & 5.93 & 3.36 & 43\% & +1.98 \\
     \bottomrule
-  \end{tabular}
-\end{table}
+  \end{tabular*}
+\end{table*}
 
-The Isolation Forest found 7 days with a score greater than 0.5, which means they are probably outliers (all of them with a spending between 25 and 41\,\eur{}). Two of them (28.6\%) are in post-exam windows, more than expected, since only 15.7\% of the days are post-exam. The other ones are two in holidays and three in class days. It looks like, as I said at the beginning, that I spend more after exams, but two days are not enough evidence.
+But that is not enough: I need to test whether these differences in mean are statistically significant. The ANOVA gives $F(3,174)=3.89$ and $p=0.010$, so at the 5\% significance level the means are not the same in every group. Comparing every pair of groups with t-tests (Bonferroni-corrected p-values), the only pair whose means differ significantly is exams and holidays ($p=0.033$). For the others I cannot say so: post-exams and classes, $p=0.47$; exams and classes, $p=1.00$; holidays and classes, $p=0.11$; post-exams and exams, $p=0.11$; and post-exams and holidays, $p=1.00$. The post-exam mean also depends on one expensive day: without the 36\,\eur{} spent on 20 March it falls from 7.12\,\eur{} to 6.06\,\eur{}.
 
-Looking at the rules in the dataset, I can see where and with whom I spend. As shown in Table~\ref{tab:rules}, after exams the combination of leisure and friends appears 3.7 times more often than expected by chance. During exams, most of my purchases are food and drinks, the same as on class days, when I usually spend alone. And lastly, when I go out with my partner, it tends to be on holidays, probably because we have more free time then. Each rule relies on few days, so these results are exploratory.
+The lower part of Table~\ref{tab:windows} shows each post-exam window. All of them have a higher mean than the class days (3.95\,\eur{}). The windows after the second midterm (M2) and the second finals (F2) are almost identical, around 6.5\,\eur{}, whereas those of the third round differ: M3 is the highest (9.64\,\eur{}) and corresponds to the midterm that I found hardest, while F3 (5.93\,\eur{}) is the lowest and already falls within the summer holidays. With only one window per case, this is an observation, not an explanation.
+
+
+
+The Isolation Forest found 7 days with a score greater than 0.5, which means they are probably outliers (all of them with a spending between 25 and 41\,\eur{}). Two of them (28.6\%) are in post-exam windows, more than expected, since only 15.7\% of the days are post-exam. The other ones are two in holidays and three in class days. In detail, the two in post-exam windows are 20 March (36\,\eur{}) and 13 May (26\,\eur{}); those in holidays are 26 June (41\,\eur{}) and 9 July (33.5\,\eur{}); and those in class days are 21 February (33\,\eur{}), 23 April (25\,\eur{}) and 3 May (26.5\,\eur{}). The ones in post-exam windows and holidays are outings (leisure, transport and food) with friends or my partner, whereas those in class days are a dinner and two days in which I bought gifts. It looks like, as I said at the beginning, that I spend more after exams, but two days are not enough evidence.
+
+Looking at the rules in the dataset, I can see where and with whom I spend. The confidence of a rule is how often the right side appears when the left side does, and the lift is how many times more often both sides appear together than if they were independent. As shown in Table~\ref{tab:rules}, after exams the combination of leisure and friends appears 3.7 times more often than expected by chance. During exams, most of my purchases are food and drinks, the same as on class days, when I usually spend alone. And lastly, when I go out with my partner, it tends to be on holidays, probably because we have more free time then. Each rule relies on few days, so these results are exploratory.
 
 \begin{table}[t]
   \caption{Selected Apriori rules (82 baskets).}
@@ -90,7 +99,7 @@ Looking at the rules in the dataset, I can see where and with whom I spend. As s
 \end{table}
 
 \section{Conclusions}
-In conclusion, I spend the same or more during holidays than in post-exam windows (7.82\,\eur{} against 7.12\,\eur{} per day), and I spend less during exam weeks (2.07\,\eur{}). The difference between post-exam windows and class days (7.12\,\eur{} against 3.95\,\eur{}) is not statistically significant after the Bonferroni correction ($p=0.47$), so my suspicion is only partly confirmed: the tendency goes in that direction, but the data cannot tell it apart from chance. The results fit better with the free-time explanation than with stress relief, even though I cannot prove it, because I did not measure stress when making these transactions. Other limitations are that I only have four post-exam windows, that my cash spending is probably incomplete and that one category of spending was excluded.
+In conclusion, I spend the same or more during holidays than in post-exam windows (7.82\,\eur{} against 7.12\,\eur{} per day), and I spend less during exam weeks (2.07\,\eur{}). What changes the most between periods is not only how much I spend but on what: leisure is around 40\% of what I spend after exams and on holidays, and zero on class days and in exam periods. The difference between post-exam windows and class days (7.12\,\eur{} against 3.95\,\eur{}) is not statistically significant after the Bonferroni correction ($p=0.47$), so my suspicion is only partly confirmed: the tendency goes in that direction, but the data cannot tell it apart from chance. The results fit better with the free-time explanation than with stress relief, even though I cannot prove it, because I did not measure stress when making these transactions. Other limitations are that I only have four post-exam windows, that my cash spending is probably incomplete and that one category of spending was excluded.
 
 This project was very interesting to do. It helped me to test some intuitions and, even though the difference is not significant, knowing this I will set a spending limit for the weeks after exams, because if it keeps happening every term it might affect my finances a lot. If I repeated this project, I would record more variables to get a more complete result; for example, my stress level every day.
 
