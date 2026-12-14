@@ -1,11 +1,3 @@
-"""Outlier analysis with an isolation forest (adapted from Practice Session PS07).
-
-Question: are my unusually high-spending days concentrated in the post-exam windows?
-Each day is a point described by (spend, n_tx). Days that are easy to isolate
-(shallow in the trees) get a high outlier score.
-
-Output: results/outlier_days.csv, results/outlier_summary.csv, figures/fig3_outliers.png
-"""
 import random
 from pathlib import Path
 import numpy as np
@@ -22,12 +14,11 @@ ROOT = Path(__file__).resolve().parents[1]
 FEATURES = ["spend", "n_tx"]
 NUM_TREES = 100
 MIN_ITEMS = 1
-SCORE_THRESHOLD = 0.5        # usual isolation-forest cut: a score clearly above 0.5 means "outlier"
+SCORE_THRESHOLD = 0.5 
 random.seed(42)
 np.random.seed(42)
 
 
-# --- functions from PS07 (same logic) ---------------------------------------------
 def pick_random_dimension(df, columns_to_ignore):
     candidates = [c for c in df if c not in columns_to_ignore]
     return random.choice(candidates)
@@ -43,9 +34,7 @@ def split_dataset(df, dimension, split):
 
 
 def isolation_tree(data, columns_to_ignore, min_items):
-    # Extra stop rule (not in PS07): many days are identical (0 EUR, 0 transactions)
-    # and cannot be split any further, so identical points form a leaf.
-    identical = len(data.drop_duplicates(subset=[c for c in data if c not in columns_to_ignore])) == 1
+    identical = len(data.drop_duplicates(subset=[c for c in data if c not in columns_to_ignore])) == 1    #Addition to PS07 code
     if len(data) <= min_items or identical:
         return {"contents": data}
     dimension = pick_random_dimension(data, columns_to_ignore)
@@ -65,9 +54,7 @@ def harmonic(s):
 
 
 def leaf_adjustment(n):
-    # Not in PS07: a leaf holding n identical days (e.g. ~100 days of 0 EUR) is not
-    # "shallow because it is rare", so its depth is increased by the average depth
-    # needed to separate n points (c(n) in the isolation forest paper).
+    # Not in PS07
     return 0.0 if n <= 1 else 2.0 * harmonic(n - 1.0) - (2.0 * (n - 1) / n)
 
 
@@ -92,7 +79,6 @@ def outlier_score_factory(df):
     n = len(df.index)
     c_n = 2.0 * harmonic(n - 1.0) - (2.0 * (n - 1) / n)
     return lambda d: 2.0 ** (-d / c_n)
-# ----------------------------------------------------------------------------------
 
 
 def main():
